@@ -4,3 +4,6 @@ node_modules
 .claude
 .bkit
 trash-can
+
+.vercel
+.env*
